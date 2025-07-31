@@ -1,0 +1,48 @@
+# =====================================================
+# Konfiguration für das HideNSeek Plugin by Demjan
+# =====================================================
+
+# Allgemeine Spieleinstellungen
+game-settings:
+  min-players: 2
+  start-countdown-seconds: 5
+  hiding-duration-seconds: 20
+  hunt-duration-minutes: 5
+  # Ab welcher Spielerzahl soll es 2 Sucher geben?
+  players-for-two-seekers: 6
+  # Punktevergabe
+  points:
+    per-kill-as-seeker: 10
+    per-survival-period-as-hider: 5 # Für jeweils 2:30 min
+    on-win: 25
+
+# Einstellungen zur Spielwelt und Arena
+arena-settings:
+  # Mittelpunkt der Arena (wird für Teleports nach dem Spiel genutzt)
+  center:
+    world: "world"
+    x: 0.5
+    y: 100.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+  world-border:
+    start-radius: 100.0
+    end-radius: 25.0
+    shrink-start-seconds-before-end: 90
+    out-of-border-elimination-seconds: 10
+
+# Einstellungen für den Enterhaken
+grappling-hook:
+  cooldown-seconds: 4
+
+# Einstellungen für Power-Ups
+power-up-settings:
+  spawn-interval-seconds: 60
+  # Mögliche Spawn-Punkte. Füge hier Koordinaten deiner Arena hinzu.
+  # Format: "world,x,y,z"
+  spawn-locations:
+    - "world,10,100,10"
+    - "world,-10,100,10"
+    - "world,10,100,-10"
+    - "world,-10,100,-10"

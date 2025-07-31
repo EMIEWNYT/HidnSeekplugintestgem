@@ -1,0 +1,11 @@
+name: HideNSeekDemjan
+version: '1.0.0'
+main: org.examplecodecamp.de.demjan.hidenseek.hidenseekplugin.HideNSeekPlugin # <-- KORRIGIERTER PFAD
+api-version: '1.21'
+author: Demjan
+description: Ein komplexes Hide and Seek Minigame.
+
+commands:
+  hidendemjan:
+    description: Hauptbefehl für das Hide and Seek Minigame.
+    usage: /<command>
